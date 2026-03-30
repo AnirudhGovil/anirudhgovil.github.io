@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I work as a Computer Vision Research Engineer at [DreamVu](https://dreamvu.com/) building perception systems on resource constrained devices for robots. I do R&D on image processing, stereoscopic depth detection, object detection, tracking and semantic segmentation.
+I work as a Computer Vision Research Engineer at [DreamVu](https://dreamvu.com/) building perception systems on resource constrained devices for robots. I do R&D on image processing, stereoscopic and monocular depth detection, object detection, person detection, pose estimation and tracking, and semantic segmentation. I've built scalable, automated pipelines for building 3D simulation environments from monocular videos.
 
-I previously worked as a Computer Vision Engineer at [Game Theory](https://www.gametheory.in/) where I detected, triangulated & tracked objects using multiple cameras for sports.
+I previously worked as a Computer Vision Engineer at [Game Theory](https://www.gametheory.in/) where I detected, triangulated & tracked objects using low res, low frame rate cameras for creating a hawkeye system as seen in sports.
 
 As a researcher at [RRC](https://robotics.iiit.ac.in/) & [PreCog](https://precog.iiit.ac.in/), I've worked on Robotic Perception, Vision Language Models & Codemixing in NLP. I've had the pleasure of being advised by [Prof. Madahava Krishna](https://robotics.iiit.ac.in/faculty_mkrishna/), [Prof. Ponnurangam Kumaraguru](https://precog.iiit.ac.in/) and [Prof. Sourav Garg](https://oravus.github.io/).  
 
